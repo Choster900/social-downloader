@@ -12,7 +12,7 @@ useHead({
 })
 
 useSeoMeta({
-  title: 'Social Downloader',
+  title: 'Clipnest',
   description: 'Download TikTok videos, Instagram Reels and X (Twitter) videos and GIFs in the quality you want.'
 })
 </script>
@@ -27,7 +27,7 @@ useSeoMeta({
             name="i-lucide-circle-arrow-down"
             class="size-6 text-primary"
           />
-          <span>Social Downloader</span>
+          <span>Clipnest</span>
         </template>
 
         <template #right>

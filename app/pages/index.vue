@@ -146,7 +146,7 @@ async function download() {
           <UInput
             v-model="state.url"
             :icon="detected ? PLATFORMS[detected].icon : 'i-lucide-link'"
-            placeholder="Paste a TikTok, Reel or X link"
+            placeholder="TikTok, Reel or X link"
             size="lg"
             class="w-full"
             autofocus

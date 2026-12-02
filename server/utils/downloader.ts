@@ -85,9 +85,10 @@ function codecName(vcodec?: string | null) {
   return null
 }
 
+// Non-breaking space keeps "~842 KB" together when the description wraps on phones
 function formatBytes(bytes: number) {
-  if (bytes >= 1024 * 1024) return `${(bytes / 1024 / 1024).toFixed(1)} MB`
-  return `${Math.max(1, Math.round(bytes / 1024))} KB`
+  if (bytes >= 1024 * 1024) return `${(bytes / 1024 / 1024).toFixed(1)}\u00A0MB`
+  return `${Math.max(1, Math.round(bytes / 1024))}\u00A0KB`
 }
 
 /** One option per quality + codec, best first. Skips audio-only, HLS duplicates and watermarked TikTok files. */
