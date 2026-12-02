@@ -232,6 +232,9 @@ export function toHttpError(error: unknown) {
 
   const fail = (statusCode: number, message: string) => createError({ statusCode, message })
   if (err.code === 'ENOENT') return fail(500, 'yt-dlp or ffmpeg is missing. Reinstall dependencies with npm install.')
+  if (/python3?\W*:? No such file|python3?: not found/i.test(text)) {
+    return fail(500, 'The installed yt-dlp needs Python 3. Run npm install again to get the standalone yt-dlp, or install python3.')
+  }
   if (err.killed) return fail(504, 'The download took too long. Please try again.')
   if (/private/i.test(text)) return fail(403, 'This post is private.')
   if (/login|cookies|empty media response|rate.?limit/i.test(text)) {

@@ -15,6 +15,10 @@ npm run dev        # http://localhost:3000
 
 Use **npm** (pnpm blocks the install scripts that download the yt-dlp and ffmpeg binaries).
 
+Works on Windows, macOS and Linux (including Docker/Alpine). On macOS and Linux, `npm install` fetches the
+standalone yt-dlp build (`scripts/install-ytdlp.mjs`), so Python is not needed. If you ever see
+`env: 'python3': No such file or directory`, run `npm install` again in that environment.
+
 Production:
 
 ```bash
