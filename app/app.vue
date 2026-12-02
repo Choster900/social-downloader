@@ -4,7 +4,7 @@ useHead({
     { name: 'viewport', content: 'width=device-width, initial-scale=1' }
   ],
   link: [
-    { rel: 'icon', href: '/favicon.ico' }
+    { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }
   ],
   htmlAttrs: {
     lang: 'en'
@@ -23,10 +23,11 @@ useSeoMeta({
     <div class="flex min-h-dvh flex-col">
       <UHeader :toggle="false">
         <template #title>
-          <UIcon
-            name="i-lucide-circle-arrow-down"
-            class="size-6 text-primary"
-          />
+          <img
+            src="/favicon.svg"
+            alt=""
+            class="size-7"
+          >
           <span>Clipnest</span>
         </template>
 

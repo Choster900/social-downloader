@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#00C16A"/>
+  <!-- Play triangle with its centroid on the square's center (x = (13.3 + 13.3 + 21.6) / 3 ≈ 16) -->
+  <path d="M13.3 11.2v9.6l8.3-4.8z" fill="#fff" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
